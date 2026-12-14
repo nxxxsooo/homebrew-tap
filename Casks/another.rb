@@ -8,25 +8,25 @@ cask "another" do
         must_succeed:   false
   end
 
-  version "0.34.0"
+  version "0.35.0"
 
   on_macos do
     on_arm do
-      sha256 "1a6bd43b3545ae2d9fde79772127c7cc09fdbf97143066342a6ad11e94ab316e"
+      sha256 "d371189235a947adeab34fb1b136326c252bfb9b06c0b7918e88a4a19daceba3"
       url "https://github.com/nxxxsooo/another/releases/download/v#{version}/another_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c8660a0c0036c0cce45da20b3b907204e0bd67b3c6a54bf315bdbe82a60fc87a"
+      sha256 "6583823a041e98f3266ee34ba7cc5003a211ea46fffbbe406f9aef580cca6f91"
       url "https://github.com/nxxxsooo/another/releases/download/v#{version}/another_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "36d2f72630f0d2c1f46d0ae3f3e2d2230c5b2aa8e54ea901681e2afbc4da38da"
+      sha256 "b8630103c5a545f1c494a728bd2c7fa0f28e2c50c10b43431476fb40d0828629"
       url "https://github.com/nxxxsooo/another/releases/download/v#{version}/another_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "be66e4dfa0ba7d765537d211244cb2f49f0f9106821e9d19db9560f2b94a94ad"
+      sha256 "1e172b8027a86653ae6c59d58456d4c7e27f8a6493892141ea821ae0074dc2f3"
       url "https://github.com/nxxxsooo/another/releases/download/v#{version}/another_#{version}_linux_amd64.tar.gz"
     end
   end
