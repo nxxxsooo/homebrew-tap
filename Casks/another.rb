@@ -8,25 +8,25 @@ cask "another" do
         must_succeed:   false
   end
 
-  version "0.38.0"
+  version "0.38.1"
 
   on_macos do
     on_arm do
-      sha256 "bd8c4dbe6d1de1ea8108dcc730402b287e2d75c1a0720d2ca8cd70134a76803f"
+      sha256 "6db1d0a579de006bb6ebd540168a13d88bc9cb1405e3fc47b64f809c81fa6c38"
       url "https://github.com/nxxxsooo/another/releases/download/v#{version}/another_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "109593fc5ddb4dc3b55d5d64f5d2ac6d741f63535fe767012cfe62537349507b"
+      sha256 "fd72e0c0735cb2e8491c4b07e83e95662a9724d1b7fc3024760295003d7911cc"
       url "https://github.com/nxxxsooo/another/releases/download/v#{version}/another_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "bf062fc77bd0c31e486c8cc2a3593a92f054ed1866a764cf5de0ab3e9e87c9a5"
+      sha256 "99c0bb9733b5905d984835f50e5955005b10c3600d35a192be866e3f381bbad8"
       url "https://github.com/nxxxsooo/another/releases/download/v#{version}/another_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0f965e75bae35d206fab57feb35d7bc7e782d4e8c8a04066c157f4e55be2d26b"
+      sha256 "c1d1791c493dae3c56090259229ba94734db9110778ced7fd4267d6530529031"
       url "https://github.com/nxxxsooo/another/releases/download/v#{version}/another_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -46,7 +46,7 @@ cask "another" do
       "~/.config/another",
     ]
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     On its first interactive launch, another adds the shell alias a if that
     name is free. Open a new shell afterwards, or run another aliases install.
   EOS
